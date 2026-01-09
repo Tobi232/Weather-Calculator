@@ -1,0 +1,9 @@
+Date,City,Temperature (°C),Humidity (%),Pressure (hPa),Wind Speed (m/s),Condition
+2026-01-01 19:32,London,4.77,79,1008,1.79,Overcast Clouds
+2026-01-01 19:33,Lagos,27.4,82,1010,3.78,Overcast Clouds
+2026-01-01 19:33,Oshodi,29.03,84,1010,4.63,Thunderstorm
+2026-01-01 19:33,Ōta,3.53,50,1010,1.46,Scattered Clouds
+2026-01-01 19:36,Lagos,27.4,82,1010,3.78,Overcast Clouds
+2026-01-01 19:50,London,4.59,79,1008,5.66,Few Clouds
+2026-01-01 19:50,Abuja,31.08,20,1009,1.71,Broken Clouds
+2026-01-02 16:02,Lagos,31.31,61,1008,5.14,Scattered Clouds
